@@ -1,83 +1,59 @@
-# FlyRank AI x Micronaut
+# FlyRank AI Backend Internship Repository
 
-```
-  _____ _               _             ___              
- |  ___| | _____      _(_)_ __   ___|  _ \ _ __ _____  __
- | |_  | |/ _ \ \ /\ / / | '_ \ / _ \ |_) | '__/ _ \ \/ /
- |  _| | | (_) \ V  V /| | | | |  __/  __/| | | (_) >  < 
- |_|   |_|\___/ \_/\_/ |_|_| |_|\___|_|   |_|  \___/_/\_\
-                  powered by Micronaut 5.0.4
-```
+Welcome! This repository tracks all assignments and tasks completed during the FlyRank AI Backend Engineering Internship.
 
-## What is this
+---
 
-A minimal backend server built with Micronaut. Two JSON endpoints, that's it. No database, no auth, no extra layers. Just a server that answers requests.
+## 📌 Assignment Directory
 
-This is assignment BE-01 for the Backend AI Engineering track at FlyRank AI (Week 1).
+Each assignment is housed in its own dedicated branch adhering to the `flyrank/assignment-<N>` naming convention:
 
-## Endpoints
+| Assignment | Branch | Tech Stack | Status | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| **Assignment 1** | [`flyrank/assignment-1`](../../tree/flyrank/assignment-1) | Java 25, Micronaut 5.0.4 | Completed | Minimal backend server with GET `/student` & GET `/status` JSON endpoints |
+| **Assignment 2** | [`flyrank/assignment-2`](../../tree/flyrank/assignment-2) | Python | In Progress | Connecting CRUD endpoints to Database (W3 Task) |
 
-| Method | Path      | Description                          |
-|--------|-----------|--------------------------------------|
-| GET    | /student  | Returns student info as JSON         |
-| GET    | /status   | Returns server status as plain text  |
+---
 
-## How to run
+## 🚀 How to Access Existing Assignments
 
-You need Java 25 and the Maven wrapper (already included).
+To view or run a specific assignment on your local machine:
 
 ```bash
-# Windows
-set JAVA_HOME=C:\Program Files\Java\jdk-25.0.3
-mvnw.bat mn:run
+# Fetch latest branches from remote
+git fetch origin
 
-# Linux / Mac
-export JAVA_HOME=/path/to/jdk-25
-./mvnw mn:run
+# Switch to Assignment 1 (Micronaut / Java)
+git checkout flyrank/assignment-1
+
+# Switch to Assignment 2 (Python)
+git checkout flyrank/assignment-2
 ```
 
-The server starts on `http://localhost:8080`. It watches for file changes and restarts automatically.
+---
 
-## Testing with curl
+## 🆕 How to Start a New Assignment Branch
 
-```bash
-curl http://localhost:8080/student
-curl http://localhost:8080/status
-```
+When starting a new task or assignment:
 
-Pretty-print the JSON:
+1. **Switch to `main` and pull the latest changes**:
+   ```bash
+   git checkout main
+   git pull origin main
+   ```
 
-```bash
-# Linux / Mac
-curl -s http://localhost:8080/student | python3 -m json.tool
+2. **Create a clean new branch using the naming convention**:
+   ```bash
+   # Syntax: git checkout -b flyrank/assignment-<number>
+   git checkout -b flyrank/assignment-3
+   ```
 
-# Windows PowerShell
-curl.exe -s http://localhost:8080/student | ConvertFrom-Json | ConvertTo-Json
-```
+3. **Develop your task, commit, and push**:
+   ```bash
+   git add .
+   git commit -m "Add implementation for Assignment 3"
+   git push -u origin flyrank/assignment-3
+   ```
 
-## Testing in browser
-
-Open these URLs in your browser:
-
-- http://localhost:8080/student
-- http://localhost:8080/status
-
-## Tech stack
-
-- Micronaut 5.0.4
-- Java 25
-- Maven
-- Netty (HTTP server)
-- Jackson (JSON)
-- JUnit 5 (tests)
-
-## Project structure
-
-```
-src/main/java/dev/hamza/
-  Application.java                    -- entry point
-  controllers/
-    ServerController.java             -- GET /status
-    StudentController.java            -- GET /student
-    studentData.java                  -- record for student response
-```
+4. **Update `README.md` on `main`**:
+   Add your new assignment to the Directory table above in `main`'s `README.md`.
