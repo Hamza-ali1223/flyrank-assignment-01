@@ -11,7 +11,8 @@ Each assignment is housed in its own dedicated branch adhering to the `flyrank/a
 | Assignment | Branch | Tech Stack | Status | Description |
 | :--- | :--- | :--- | :--- | :--- |
 | **Assignment 1** | [`flyrank/assignment-1`](../../tree/flyrank/assignment-1) | Java 25, Micronaut 5.0.4 | Completed | Minimal backend server with GET `/student` & GET `/status` JSON endpoints |
-| **Assignment 2** | [`flyrank/assignment-2`](../../tree/flyrank/assignment-2) | Python | In Progress | Connecting CRUD endpoints to Database (W3 Task) |
+| **Assignment 2** | [`flyrank/assignment-2`](../../tree/flyrank/assignment-2) | Python, FastAPI, SQLite | Completed | Connecting CRUD endpoints to Database (W3 Task) |
+| **Assignment 3** | [`flyrank/assignment-3`](../../tree/flyrank/assignment-3) | TypeScript, Node 22, Fastify, PostgreSQL, Docker | Completed | Containerize the stack: Postgres in Docker with migrations, 1000-row seed & `docker compose up` (W3 Task) |
 
 ---
 
@@ -28,6 +29,9 @@ git checkout flyrank/assignment-1
 
 # Switch to Assignment 2 (Python)
 git checkout flyrank/assignment-2
+
+# Switch to Assignment 3 (TypeScript / Fastify / Docker)
+git checkout flyrank/assignment-3
 ```
 
 ---
@@ -45,7 +49,7 @@ When starting a new task or assignment:
 2. **Create a clean new branch using the naming convention**:
    ```bash
    # Syntax: git checkout -b flyrank/assignment-<number>
-   git checkout -b flyrank/assignment-3
+   git checkout -b flyrank/assignment-4
    ```
 
 3. **Develop your task, commit, and push**:
