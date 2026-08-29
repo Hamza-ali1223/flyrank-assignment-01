@@ -16,3 +16,12 @@ out/
 .commandcode/
 AGENTS.md
 tasks.db
+
+# --- A3: TypeScript / Docker ---
+.env
+.env.local
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc

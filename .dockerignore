@@ -1,0 +1,16 @@
+node_modules
+dist
+.venv
+.env
+.env.local
+.git
+.gitignore
+.commandcode
+.idea
+__pycache__
+tasks.db
+screenshots
+*.md
+*.pdf
+Dockerfile
+docker-compose.yml
